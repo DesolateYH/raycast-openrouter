@@ -1,5 +1,5 @@
-import { Detail } from "@raycast/api";
+import { TranslateForm } from "./components/TranslateForm";
 
 export default function Command() {
-  return <Detail markdown="还没实现" />;
+  return <TranslateForm />;
 }
